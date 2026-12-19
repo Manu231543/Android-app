@@ -1,0 +1,16 @@
+{
+  "name": "shakki-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shakki-pelin Android-sovellus (Capacitor)",
+  "scripts": {
+    "www": "node scripts/prepare-www.mjs",
+    "sync": "npm run www && npx cap sync android",
+    "open": "npx cap open android"
+  },
+  "devDependencies": {
+    "three": "0.128.0",
+    "@fontsource/bricolage-grotesque": "*",
+    "@fontsource/instrument-sans": "*"
+  }
+}

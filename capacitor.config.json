@@ -1,0 +1,9 @@
+{
+  "appId": "fi.linnanvuo.shakki",
+  "appName": "Shakki",
+  "webDir": "www",
+  "backgroundColor": "#16110d",
+  "android": {
+    "backgroundColor": "#16110d"
+  }
+}

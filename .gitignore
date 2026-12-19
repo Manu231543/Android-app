@@ -2,3 +2,13 @@
 shakki_test.html
 node_modules/
 d2.png
+
+# Android / Capacitor
+www/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+keystore.properties
