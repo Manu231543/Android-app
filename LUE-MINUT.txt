@@ -1,0 +1,17 @@
+SHAKKI - kotinäytön sovellus iPhonelle ja Androidille
+
+1. Lataa kaikki tämän kansion tiedostot ilmaiseen verkkopalveluun (esim. Netlify, Cloudflare Pages tai GitHub Pages).
+   index.html pitää olla palvelun juuressa. Osoitteen pitää alkaa https://
+2. Avaa saamasi osoite puhelimen selaimella.
+
+iPhone (Safari):
+   Napauta Jaa-kuvaketta ja valitse "Lisää Koti-valikkoon".
+
+Android (Chrome):
+   Napauta selaimen valikkoa (kolme pistettä) ja valitse "Asenna sovellus" tai "Lisää aloitusnäyttöön".
+   Sovellus ilmestyy sovelluslistaan ja aloitusnäytölle omalla kuvakkeellaan.
+
+3. Avaa Shakki kuvakkeesta. Se aukeaa koko ruudulla ilman selainta.
+
+Ensimmäisellä avauskerralla tarvitaan nettiyhteys. Sen jälkeen peli aukeaa myös ilman verkkoa.
+Jos päivität tiedostot palveluun, sulje sovellus kokonaan ja avaa se kahdesti, jotta uusi versio tulee käyttöön.
